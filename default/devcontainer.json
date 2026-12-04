@@ -24,6 +24,6 @@
     "GIT_COMMITTER_NAME": "Paaaddy",
     "GIT_COMMITTER_EMAIL": "YOUR_NOREPLY_EMAIL"
   },
-  "postCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude /home/vscode/.config && curl -fsSL https://herdr.dev/install.sh | sh",
+  "postCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude /home/vscode/.config",
   "postStartCommand": "gh auth setup-git >/dev/null 2>&1 || true"
 }
